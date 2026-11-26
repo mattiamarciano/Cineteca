@@ -1,0 +1,17 @@
+<%- include("partials/header") %>
+
+<h1>Benvenuto nella Cineteca</h1>
+<p>
+  La Cineteca è un piccolo archivio cinematografico digitale.
+  Puoi consultare il catalogo dei film, vedere i dettagli di ogni opera,
+  cercare un film per titolo e aggiungere nuovi film all'archivio.
+</p>
+
+<p class="totale">Film presenti nell'archivio: <strong><%= totale %></strong></p>
+
+<div class="pulsanti">
+  <a class="bottone" href="/film">Consulta il catalogo</a>
+  <a class="bottone" href="/film/nuovo">Aggiungi un film</a>
+</div>
+
+<%- include("partials/footer") %>

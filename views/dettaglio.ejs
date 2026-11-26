@@ -1,0 +1,17 @@
+<%- include("partials/header") %>
+
+<h1><%= film.titolo %></h1>
+
+<dl class="dettaglio">
+  <dt>Regista</dt>             <dd><%= film.regista %></dd>
+  <dt>Anno di uscita</dt>      <dd><%= film.anno %></dd>
+  <dt>Genere</dt>              <dd><%= film.genere %></dd>
+  <dt>Durata</dt>              <dd><%= film.durata %> minuti</dd>
+  <dt>Paese di produzione</dt> <dd><%= film.paese %></dd>
+  <dt>Casa cinematografica</dt><dd><%= film.casaCinematografica %></dd>
+  <dt>Trama</dt>               <dd><%= film.trama %></dd>
+</dl>
+
+<p><a href="/film">&larr; Torna al catalogo</a></p>
+
+<%- include("partials/footer") %>

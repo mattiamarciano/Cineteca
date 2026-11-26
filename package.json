@@ -1,0 +1,15 @@
+{
+  "name": "cineteca",
+  "version": "1.0.0",
+  "description": "Piccolo archivio cinematografico digitale con Node.js, Express ed EJS",
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "dependencies": {
+    "dotenv": "^18.0.10",
+    "ejs": "^3.1.10",
+    "express": "^5.1.0",
+    "mysql2": "^3.24.6"
+  }
+}

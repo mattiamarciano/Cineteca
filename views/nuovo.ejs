@@ -1,0 +1,37 @@
+<%- include("partials/header") %>
+
+<h1>Aggiungi un nuovo film</h1>
+
+<% if (errore) { %>
+  <p class="errore"><%= errore %></p>
+<% } %>
+
+<form action="/film/nuovo" method="POST" class="modulo">
+  <label>Titolo
+    <input type="text" name="titolo" value="<%= dati.titolo || '' %>" required>
+  </label>
+  <label>Regista
+    <input type="text" name="regista" value="<%= dati.regista || '' %>" required>
+  </label>
+  <label>Anno di uscita
+    <input type="number" name="anno" value="<%= dati.anno || '' %>" required>
+  </label>
+  <label>Genere
+    <input type="text" name="genere" value="<%= dati.genere || '' %>" required>
+  </label>
+  <label>Durata (minuti)
+    <input type="number" name="durata" value="<%= dati.durata || '' %>" required>
+  </label>
+  <label>Paese di produzione
+    <input type="text" name="paese" value="<%= dati.paese || '' %>" required>
+  </label>
+  <label>Casa cinematografica
+    <input type="text" name="casaCinematografica" value="<%= dati.casaCinematografica || '' %>" required>
+  </label>
+  <label>Trama
+    <textarea name="trama" rows="4" required><%= dati.trama || '' %></textarea>
+  </label>
+  <button type="submit">Salva film</button>
+</form>
+
+<%- include("partials/footer") %>

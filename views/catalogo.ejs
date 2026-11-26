@@ -1,0 +1,41 @@
+<%- include("partials/header") %>
+
+<h1><%= ricerca ? 'Risultati per "' + ricerca + '"' : "Catalogo dei film" %></h1>
+
+<form action="/cerca" method="GET" class="ricerca">
+  <input type="text" name="titolo" placeholder="Cerca per titolo..." value="<%= ricerca %>">
+  <button type="submit">Cerca</button>
+</form>
+
+<% if (film.length === 0) { %>
+  <p>Nessun film trovato.</p>
+<% } else { %>
+  <table>
+    <thead>
+      <tr>
+        <th>Titolo</th>
+        <th>Regista</th>
+        <th>Anno</th>
+        <th>Genere</th>
+        <th>Durata</th>
+      </tr>
+    </thead>
+    <tbody>
+      <% film.forEach(function (f) { %>
+        <tr>
+          <td><a href="/film/<%= f.id %>"><%= f.titolo %></a></td>
+          <td><%= f.regista %></td>
+          <td><%= f.anno %></td>
+          <td><%= f.genere %></td>
+          <td><%= f.durata %> min</td>
+        </tr>
+      <% }) %>
+    </tbody>
+  </table>
+<% } %>
+
+<% if (ricerca) { %>
+  <p><a href="/film">&larr; Torna al catalogo completo</a></p>
+<% } %>
+
+<%- include("partials/footer") %>
